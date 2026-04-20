@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Pink Butterfly Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="disc-player-case">
+            <div class="platter">
+                <div class="vinyl-record" id="vinyl">
+                    <div class="label"></div>
+                </div>
+            </div>
+            <div class="tonearm" id="tonearm"></div>
+        </div>
+
+        <audio id="mainAudio" src="audio.mp3" preload="metadata"></audio>
+
+        <div class="player-controls">
+            <h2 class="player-title">Audio Player</h2>
+            
+            <div class="button-group">
+                <button id="playBtn" class="control-btn play-pause">Play</button>
+                <button id="pauseBtn" class="control-btn play-pause">Pause</button>
+                <button id="muteBtn" class="control-btn mute">Mute</button>
+            </div>
+
+            <div class="volume-container">
+                <div class="volume-stepper">
+                    <button id="volDown" class="step-btn">−</button>
+                    <div class="speaker-icon" id="speakerIcon">🔊</div>
+                    <button id="volUp" class="step-btn">+</button>
+                </div>
+            </div>
+
+            <div class="playback-info">
+                <p>Time: <span id="timeDisplay">0.0</span> / <span id="durationDisplay">0.0</span> sec</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
